@@ -1,12 +1,9 @@
-import express from "express";
+import express from 'express';
 
 const app = express();
 
-
-app.get("/", (req, res) => {
-   res.status(200).send("Hello from Aquicisions!")
+app.get('/', (req, res) => {
+  res.status(200).send('Hello from Aquicisions!');
 });
-
-
 
 export default app;
